@@ -1,7 +1,7 @@
 
 # Mini project 주제
 ### 과일관리 프로그램
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FFruit&psig=AOvVaw0Bpjcg0cTJVNSnRb8j9Ubg&ust=1588164653082000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDg0cGUi-kCFQAAAAAdAAAAABAD)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Culinary_fruits_front_view.jpg/220px-Culinary_fruits_front_view.jpg)
 
 # Mini project가 가지고 있는 기능
 ### CRUD
