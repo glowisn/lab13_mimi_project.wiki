@@ -4,7 +4,7 @@
 
 # Mini project가 가지고 있는 기능
 ### CRUD
-Create, Read, Update, Delete
+Create, Read, Update, Delete\n
 -예찬 4/28일 완료
 
 ### 데이터 파일 저장 / 읽어오기
